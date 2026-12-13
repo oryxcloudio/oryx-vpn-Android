@@ -1,0 +1,13 @@
+# Display Oryx VPN Android v3.3.3 real language breakdown without exposing private source code
+docs/stack/*.js text eol=lf linguist-language=JavaScript linguist-documentation=false linguist-generated=false linguist-vendored=false linguist-detectable=true
+docs/stack/*.kt text eol=lf linguist-language=Kotlin linguist-documentation=false linguist-generated=false linguist-vendored=false linguist-detectable=true
+docs/stack/*.css text eol=lf linguist-language=CSS linguist-documentation=false linguist-generated=false linguist-vendored=false linguist-detectable=true
+docs/stack/*.html text eol=lf linguist-language=HTML linguist-documentation=false linguist-generated=false linguist-vendored=false linguist-detectable=true
+docs/stack/*.sh text eol=lf linguist-language=Shell linguist-documentation=false linguist-generated=false linguist-vendored=false linguist-detectable=true
+docs/stack/*.go text eol=lf linguist-language=Go linguist-documentation=false linguist-generated=false linguist-vendored=false linguist-detectable=true
+docs/stack/*.py text eol=lf linguist-language=Python linguist-documentation=false linguist-generated=false linguist-vendored=false linguist-detectable=true
+
+# Exclude public text and markdown assets from language statistics
+*.txt linguist-detectable=false
+*.md linguist-detectable=false
+docs/*.svg linguist-detectable=false
