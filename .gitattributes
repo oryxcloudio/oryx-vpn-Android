@@ -11,3 +11,5 @@ docs/stack/*.py text eol=lf linguist-language=Python linguist-documentation=fals
 *.txt linguist-detectable=false
 *.md linguist-detectable=false
 docs/*.svg linguist-detectable=false
+
+# refresh
