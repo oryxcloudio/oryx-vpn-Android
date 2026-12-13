@@ -1,0 +1,3 @@
+version=3.3.3
+url=https://github.com/oryxcloudio/oryx-vpn-Android/releases/latest
+note=نوتیفیکیشن انگلیسی Bold با نمایش کشور و شهر، میانبرهای انگلیسی همراه با یوتیوب و ترجمه کامل انگلیسی

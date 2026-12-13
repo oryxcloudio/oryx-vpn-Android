@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 130" width="900" height="130" role="img" aria-label="Support Oryx VPN">
+  <defs>
+    <linearGradient id="sBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#130836"/>
+      <stop offset="50%" stop-color="#0B0F2E"/>
+      <stop offset="100%" stop-color="#091D2C"/>
+    </linearGradient>
+    <linearGradient id="sGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F0ABFC"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#3CEFC0"/>
+    </linearGradient>
+    <linearGradient id="diaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5D0FE"/>
+      <stop offset="48%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#3CEFC0"/>
+    </linearGradient>
+    <filter id="sGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes floatDia { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    .dia-f { animation: floatDia 3.6s ease-in-out infinite; }
+  </style>
+
+  <rect x="6" y="6" width="888" height="118" rx="22" fill="url(#sBg)" stroke="url(#sGrad)" stroke-opacity="0.50" stroke-width="1.5"/>
+
+  <!-- Left Floating Neon Diamond Emblem -->
+  <g transform="translate(88, 65)">
+    <circle cx="0" cy="0" r="34" fill="#170B3D" stroke="url(#sGrad)" stroke-opacity="0.45" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#3CEFC0" stroke-width="1.5" opacity="0">
+      <animate attributeName="r" values="30;46" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <g class="dia-f">
+      <polygon points="0,-19 19,-4 0,20 -19,-4" fill="url(#diaGrad)" filter="url(#sGlow)"/>
+      <polygon points="0,-19 9,-4 0,20 -9,-4" fill="#FFFFFF" fill-opacity="0.26"/>
+      <line x1="-19" y1="-4" x2="19" y2="-4" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2"/>
+    </g>
+  </g>
+
+  <!-- Center Title & Subtitle -->
+  <text x="150" y="54" fill="url(#sGrad)" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="900" letter-spacing="1.5">SUPPORT ORYX CLOUD</text>
+  <text x="150" y="80" fill="#CBD5E1" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600">Keep our global servers high-speed, resilient, and 100% free for everyone</text>
+  <text x="150" y="100" fill="#7DD3FC" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700">100% Community Powered  •  No Subscriptions  •  No Ads</text>
+
+  <!-- Right Live Network Pills (TRX & TON) -->
+  <g transform="translate(668, 28)">
+    <rect x="0" y="0" width="194" height="32" rx="16" fill="#1E091A" stroke="#FF3B5C" stroke-opacity="0.65" stroke-width="1.2"/>
+    <circle cx="18" cy="16" r="4.5" fill="#FF3B5C" filter="url(#sGlow)">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="20.5" fill="#FFE4E9" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="800">TRX  •  TRC20 Ready</text>
+
+    <rect x="0" y="42" width="194" height="32" rx="16" fill="#081C2E" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.2"/>
+    <circle cx="18" cy="58" r="4.5" fill="#38BDF8" filter="url(#sGlow)">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="62.5" fill="#DCF4FF" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="800">TON  •  GRAM Ready</text>
+  </g>
+</svg>

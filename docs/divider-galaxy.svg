@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 36" width="900" height="36" role="img" aria-label="Cosmic Divider">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D946EF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#3CEFC0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#3CEFC0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="divPulseL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E879F9" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F0ABFC" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="divPulseR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3CEFC0" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#3CEFC0" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dGlow" x="-30%" y="-80%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base neon horizon line -->
+  <line x1="20" y1="18" x2="880" y2="18" stroke="url(#divLine)" stroke-width="1.4"/>
+
+  <!-- Dual symmetric light beams shooting out from center -->
+  <rect x="450" y="16.4" width="110" height="3.2" rx="1.6" fill="url(#divPulseR)" filter="url(#dGlow)">
+    <animate attributeName="x" values="450;780;780" keyTimes="0;0.75;1" dur="3.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.2;0.75;1" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="340" y="16.4" width="110" height="3.2" rx="1.6" fill="url(#divPulseL)" filter="url(#dGlow)">
+    <animate attributeName="x" values="340;10;10" keyTimes="0;0.75;1" dur="3.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.2;0.75;1" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Small orbiting accent dots -->
+  <circle cx="422" cy="18" r="2.2" fill="#E879F9" opacity="0.85">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="478" cy="18" r="2.2" fill="#3CEFC0" opacity="0.85">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Center glowing 4-point cosmic crystal -->
+  <g transform="translate(450, 18)">
+    <circle cx="0" cy="0" r="11" fill="#0B0724" stroke="#8B5CF6" stroke-opacity="0.65" stroke-width="1.2"/>
+    <path d="M0 -8 L2.4 -2.4 L8 0 L2.4 2.4 L0 8 L-2.4 2.4 L-8 0 L-2.4 -2.4 Z" fill="#3CEFC0" filter="url(#dGlow)">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="0" cy="0" r="2.2" fill="#FFFFFF"/>
+  </g>
+</svg>

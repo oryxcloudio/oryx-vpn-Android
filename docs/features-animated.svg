@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210" role="img" aria-label="ORYX VPN Core Features">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08041C"/>
+      <stop offset="50%" stop-color="#120936"/>
+      <stop offset="100%" stop-color="#060314"/>
+    </linearGradient>
+    <linearGradient id="fBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D946EF" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#3CEFC0" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="fLaser" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E879F9"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#3CEFC0"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A1046" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#0B0622" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E879F9"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#3CEFC0"/>
+    </linearGradient>
+    <filter id="fGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="fClip"><rect x="6" y="6" width="888" height="198" rx="22" ry="22"/></clipPath>
+  </defs>
+
+  <style>
+    @keyframes fTrace { from { stroke-dashoffset: 2200; } to { stroke-dashoffset: 0; } }
+    @keyframes fWave { from { stroke-dashoffset: 160; } to { stroke-dashoffset: 0; } }
+    .f-laser { stroke-dasharray: 160 2040; animation: fTrace 7.5s linear infinite; }
+    .f-wave { stroke-dasharray: 38 122; animation: fWave 2.1s linear infinite; }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect x="6" y="6" width="888" height="198" fill="url(#fBg)"/>
+    <circle cx="586" cy="101" r="1.1" fill="#7DD3FC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.76s" begin="1.54s" repeatCount="indefinite"/></circle>
+    <circle cx="568" cy="149" r="1.1" fill="#7DD3FC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.29s" begin="0.94s" repeatCount="indefinite"/></circle>
+    <circle cx="589" cy="73" r="1.1" fill="#7DD3FC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.44s" begin="0.19s" repeatCount="indefinite"/></circle>
+    <circle cx="798" cy="110" r="1.1" fill="#7DD3FC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.76s" begin="2.94s" repeatCount="indefinite"/></circle>
+    <circle cx="678" cy="128" r="0.8" fill="#FFFFFF" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.45s" begin="3.66s" repeatCount="indefinite"/></circle>
+    <circle cx="315" cy="57" r="1.1" fill="#F0ABFC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.38s" begin="2.48s" repeatCount="indefinite"/></circle>
+    <circle cx="39" cy="25" r="1.1" fill="#F0ABFC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.54s" begin="1.65s" repeatCount="indefinite"/></circle>
+    <circle cx="366" cy="12" r="0.8" fill="#3CEFC0" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.83s" begin="1.38s" repeatCount="indefinite"/></circle>
+    <circle cx="391" cy="127" r="0.8" fill="#7DD3FC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.19s" begin="2.23s" repeatCount="indefinite"/></circle>
+    <circle cx="86" cy="53" r="0.8" fill="#F0ABFC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.41s" begin="0.0s" repeatCount="indefinite"/></circle>
+    <circle cx="785" cy="105" r="1.1" fill="#FFFFFF" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.79s" begin="1.87s" repeatCount="indefinite"/></circle>
+    <circle cx="181" cy="191" r="0.8" fill="#FFFFFF" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.15s" begin="0.99s" repeatCount="indefinite"/></circle>
+    <circle cx="414" cy="32" r="1.4" fill="#3CEFC0" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.26s" begin="2.32s" repeatCount="indefinite"/></circle>
+    <circle cx="290" cy="74" r="0.8" fill="#3CEFC0" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.74s" begin="0.73s" repeatCount="indefinite"/></circle>
+    <circle cx="322" cy="84" r="1.1" fill="#F0ABFC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.77s" begin="2.46s" repeatCount="indefinite"/></circle>
+    <circle cx="349" cy="35" r="0.8" fill="#7DD3FC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.4s" begin="0.69s" repeatCount="indefinite"/></circle>
+    <circle cx="55" cy="50" r="1.4" fill="#7DD3FC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.74s" begin="1.13s" repeatCount="indefinite"/></circle>
+    <circle cx="504" cy="141" r="1.1" fill="#F0ABFC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.41s" begin="3.69s" repeatCount="indefinite"/></circle>
+    <circle cx="674" cy="63" r="1.1" fill="#3CEFC0" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.17s" begin="3.37s" repeatCount="indefinite"/></circle>
+    <circle cx="666" cy="94" r="0.8" fill="#3CEFC0" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.83s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="628" cy="165" r="0.8" fill="#7DD3FC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.33s" begin="3.26s" repeatCount="indefinite"/></circle>
+    <circle cx="698" cy="99" r="0.8" fill="#3CEFC0" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.51s" begin="1.63s" repeatCount="indefinite"/></circle>
+    <circle cx="612" cy="136" r="1.1" fill="#F0ABFC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.63s" begin="2.43s" repeatCount="indefinite"/></circle>
+    <circle cx="148" cy="166" r="0.8" fill="#3CEFC0" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.65s" begin="3.17s" repeatCount="indefinite"/></circle>
+    <circle cx="668" cy="59" r="0.8" fill="#7DD3FC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.61s" begin="0.93s" repeatCount="indefinite"/></circle>
+    <circle cx="615" cy="95" r="1.4" fill="#3CEFC0" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.48s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="881" cy="71" r="1.4" fill="#3CEFC0" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.43s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="630" cy="50" r="0.8" fill="#3CEFC0" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.74s" begin="3.65s" repeatCount="indefinite"/></circle>
+    <circle cx="464" cy="161" r="0.8" fill="#FFFFFF" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.43s" begin="2.13s" repeatCount="indefinite"/></circle>
+    <circle cx="51" cy="101" r="1.4" fill="#F0ABFC" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.23s" begin="1.14s" repeatCount="indefinite"/></circle>
+    <circle cx="409" cy="176" r="1.1" fill="#3CEFC0" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.67s" begin="1.07s" repeatCount="indefinite"/></circle>
+    <circle cx="122" cy="150" r="0.8" fill="#3CEFC0" opacity="0.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.33s" begin="0.18s" repeatCount="indefinite"/></circle>
+
+    <!-- CARD 1: XRAY-CORE ENGINE -->
+    <g transform="translate(24, 22)">
+      <rect x="0" y="0" width="201" height="166" rx="18" fill="url(#cardBg)" stroke="#E879F9" stroke-opacity="0.40" stroke-width="1.2"/>
+      <!-- Animated Spinning Reactor -->
+      <g transform="translate(100, 56)">
+        <circle cx="0" cy="0" r="28" fill="#140A38" stroke="#E879F9" stroke-opacity="0.25" stroke-width="1.5"/>
+        <circle cx="0" cy="0" r="24" fill="none" stroke="url(#waveGrad)" stroke-width="2.4" stroke-dasharray="32 14 14 14" stroke-linecap="round" filter="url(#fGlow)">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.5s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="0" cy="0" r="14" fill="none" stroke="#3CEFC0" stroke-width="1.6" stroke-dasharray="18 10">
+          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="4s" repeatCount="indefinite"/>
+        </circle>
+        <!-- Lightning bolt -->
+        <path d="M2 -10 L-7 2 H0 L-2 10 L7 -2 H0 Z" fill="#FFFFFF" filter="url(#fGlow)"/>
+      </g>
+      <text x="100" y="109" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800">XRAY-CORE ENGINE</text>
+      <text x="100" y="128" text-anchor="middle" fill="#C4B5FD" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600">Parallel Smart Scan</text>
+      <!-- Live Pulse Wave -->
+      <path d="M 22 148 L 62 148 L 72 138 L 82 155 L 92 144 L 106 148 L 179 148" fill="none" stroke="#E879F9" stroke-opacity="0.25" stroke-width="1.5"/>
+      <path d="M 22 148 L 62 148 L 72 138 L 82 155 L 92 144 L 106 148 L 179 148" fill="none" stroke="url(#waveGrad)" stroke-width="2.2" stroke-linecap="round" class="f-wave" filter="url(#fGlow)"/>
+    </g>
+
+    <!-- CARD 2: AUTO-FAILOVER -->
+    <g transform="translate(241, 22)">
+      <rect x="0" y="0" width="201" height="166" rx="18" fill="url(#cardBg)" stroke="#38BDF8" stroke-opacity="0.40" stroke-width="1.2"/>
+      <!-- Dual-Route Failover Graphic -->
+      <g transform="translate(28, 30)">
+        <!-- Left client node -->
+        <circle cx="14" cy="26" r="7" fill="#38BDF8" filter="url(#fGlow)"/>
+        <!-- Top route (active healthy) -->
+        <path d="M 21 24 Q 72 0 124 14" fill="none" stroke="#3CEFC0" stroke-opacity="0.32" stroke-width="1.8"/>
+        <path d="M 21 24 Q 72 0 124 14" fill="none" stroke="#3CEFC0" stroke-width="2.4" stroke-linecap="round" class="f-wave" filter="url(#fGlow)"/>
+        <!-- Bottom route (backup standby) -->
+        <path d="M 21 28 Q 72 52 124 40" fill="none" stroke="#E879F9" stroke-opacity="0.28" stroke-width="1.6" stroke-dasharray="4 4"/>
+        <!-- Server nodes -->
+        <circle cx="130" cy="14" r="8" fill="#0B1F2E" stroke="#3CEFC0" stroke-width="2"/>
+        <circle cx="130" cy="14" r="3.5" fill="#3CEFC0">
+          <animate attributeName="r" values="3;5;3" dur="1.8s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="130" cy="40" r="6.5" fill="#1E0B2E" stroke="#E879F9" stroke-opacity="0.65" stroke-width="1.5"/>
+      </g>
+      <text x="100" y="109" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800">AUTO-FAILOVER</text>
+      <text x="100" y="128" text-anchor="middle" fill="#BAE6FD" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600">Zero-Drop Switching</text>
+      <!-- Status pill -->
+      <rect x="44" y="138" width="112" height="19" rx="9.5" fill="#0A2229" stroke="#3CEFC0" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="57" cy="147.5" r="3.2" fill="#3CEFC0">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="107" y="151" text-anchor="middle" fill="#7CF7E4" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700">AUTO SWITCH</text>
+    </g>
+
+    <!-- CARD 3: OFFLINE GALAXY MAP -->
+    <g transform="translate(458, 22)">
+      <rect x="0" y="0" width="201" height="166" rx="18" fill="url(#cardBg)" stroke="#3CEFC0" stroke-opacity="0.40" stroke-width="1.2"/>
+      <!-- Live Radar Scope -->
+      <g transform="translate(100, 56)">
+        <circle cx="0" cy="0" r="28" fill="#0B132B" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+        <circle cx="0" cy="0" r="18" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+        <circle cx="0" cy="0" r="8" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+        <!-- Rotating radar needle -->
+        <line x1="0" y1="0" x2="0" y2="-26" stroke="#3CEFC0" stroke-width="2" stroke-linecap="round" filter="url(#fGlow)">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.6s" repeatCount="indefinite"/>
+        </line>
+        <!-- Sonar target ping -->
+        <circle cx="10" cy="-9" r="3" fill="#3CEFC0">
+          <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="10" cy="-9" r="3" fill="none" stroke="#3CEFC0" stroke-width="1.2">
+          <animate attributeName="r" values="3;13" dur="1.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.9;0" dur="1.8s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="0" cy="0" r="3" fill="#FFFFFF"/>
+      </g>
+      <text x="100" y="109" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800">GALAXY WORLD MAP</text>
+      <text x="100" y="128" text-anchor="middle" fill="#A7F3D0" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600">100% Offline • 60 FPS</text>
+      <rect x="44" y="138" width="112" height="19" rx="9.5" fill="#0E1535" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="100" y="151" text-anchor="middle" fill="#7DD3FC" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700">174 COUNTRIES</text>
+    </g>
+
+    <!-- CARD 4: GAMING & PRIVACY SHIELD -->
+    <g transform="translate(675, 22)">
+      <rect x="0" y="0" width="201" height="166" rx="18" fill="url(#cardBg)" stroke="#C084FC" stroke-opacity="0.42" stroke-width="1.2"/>
+      <!-- Glowing Shield + Pulse -->
+      <g transform="translate(100, 56)">
+        <circle cx="0" cy="0" r="24" fill="none" stroke="#E879F9" stroke-width="1.4" opacity="0">
+          <animate attributeName="r" values="20;34" dur="2.4s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.75;0" dur="2.4s" repeatCount="indefinite"/>
+        </circle>
+        <path d="M0 -24 L20 -16 V0 C20 13 11 22 0 26 C-11 22 -20 13 -20 0 V-16 Z" fill="#180C3D" stroke="url(#waveGrad)" stroke-width="2.4" stroke-linejoin="round" filter="url(#fGlow)"/>
+        <polyline points="-7,1 -2,6 9,-6" fill="none" stroke="#3CEFC0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="100" y="109" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800">GAMING &amp; SHIELD</text>
+      <text x="100" y="128" text-anchor="middle" fill="#F5D0FE" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600">Low Jitter • Ad Blocker</text>
+      <rect x="44" y="138" width="112" height="19" rx="9.5" fill="#210B38" stroke="#E879F9" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="100" y="151" text-anchor="middle" fill="#F0ABFC" font-family="Segoe UI, Roboto, DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700">BYPASS IRAN</text>
+    </g>
+  </g>
+
+  <rect x="6" y="6" width="888" height="198" rx="22" ry="22" fill="none" stroke="url(#fBorder)" stroke-width="1.4"/>
+  <rect x="6" y="6" width="888" height="198" rx="22" ry="22" fill="none" stroke="url(#fLaser)" stroke-width="2.4" stroke-linecap="round" class="f-laser" filter="url(#fGlow)"/>
+</svg>
